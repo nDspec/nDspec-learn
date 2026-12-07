@@ -1,3 +1,4 @@
 .ipynb_checkpoints/*
 psd_classifier/.ipynb_checkpoints/
 emulators/.ipynb_checkpoints/
+data/nthcomp_dataset_2e4.h5
